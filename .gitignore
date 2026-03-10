@@ -1,0 +1,6 @@
+# Project files
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
